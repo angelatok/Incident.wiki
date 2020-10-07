@@ -1,0 +1,33 @@
+{
+    "id":"5f7bef8f5b731c24969dfa9f",
+    "name":"angela",
+    "type":"MEDICAL",
+    "status":"OPEN",
+    "description":null,
+    "openAt":null,
+    "closeAt":null,
+    "rejectedAt":null,
+    "actionParty":null,
+    "manager":null,
+    "location":null,
+    "template":null,
+    "reportedBy":null,
+    "context":{
+        "type":"sdwi",
+        "origin":"sdwi",
+        "ids":["default","sdwi","meyz","aiim","yfak","default"]
+    },
+    "pendingAt":null,
+    "occuredAt":"2020-10-06T04:16:15.937+00:00",
+    "origin":{
+        "from":"sdwi",
+        "id":"sdwi",
+        "deviceID":"sdwi",
+        "updatedAt":"Tue Oct 06 12:16:15 SGT 2020"
+    },
+    "createdBy":null,
+    "updatedBy":null,
+    "statusUpdate":null,
+    "attachment":null,
+    "patientInfo":null
+}
